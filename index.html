@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbería en Manga, Cartagena | Baltazar Barbería</title>
+<meta name="description" content="Barbería en Manga, Cartagena: corte de cabello, barba, afeitado y corte para niños. Mira los precios y reserva tu cita por WhatsApp.">
+<!-- DEMO: quitar esta línea al publicar la versión final -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#181818">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Baltazar Barbería">
+<meta property="og:description" content="Reserva tu cita en Manga, Cartagena.">
+<!-- Al tener dominio propio, cambiar estas dos direcciones -->
+<meta property="og:url" content="https://davidcaroo.github.io/baltazar-barberia/">
+<meta property="og:image" content="https://davidcaroo.github.io/baltazar-barberia/img/logo-compartir.jpg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<link rel="icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Marcellus&display=swap">
+<link rel="stylesheet" href="estilos.css?v=11">
+<!-- Datos para Google. Al tener dominio, agregar "url" e "image" con direcciones completas -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarberShop",
+  "name": "Baltazar Barbería",
+  "telephone": "+573003573381",
+  "address": {"@type": "PostalAddress", "streetAddress": "Cra 19A #26-49, Manga", "addressLocality": "Cartagena de Indias", "addressRegion": "Bolívar", "addressCountry": "CO"},
+  "geo": {"@type": "GeoCoordinates", "latitude": 10.4156105, "longitude": -75.5383726},
+  "hasMap": "https://www.google.com/maps?cid=12603847036639065627",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:30", "closes": "20:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:30", "closes": "17:00"}
+  ],
+  "sameAs": ["https://www.instagram.com/baltazarbarberia/"]
+}
+</script>
+</head>
+<body>
+<!-- DEMO: quitar este aviso al publicar -->
+<p class="aviso">Demo: precios, tiempos y barberos de ejemplo</p>
+
+<nav class="barra" aria-label="Principal">
+  <a class="marca" href="#inicio"><img src="img/icono.png" width="42" height="42" alt="">Baltazar</a>
+  <div class="barra-enlaces">
+    <a href="#servicios">Servicios</a>
+    <a href="#trabajos">Cortes</a>
+    <a href="#resenas">Reseñas</a>
+    <a href="#visita">Ubicación</a>
+  </div>
+  <a class="barra-wa" href="https://wa.me/573003573381?text=Hola%2C%20Baltazar%20Barber%C3%ADa.%20Tengo%20una%20pregunta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.2-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.300-.9.900-.9 2.100s.900 2.400 1 2.600c.1.200 1.800 2.700 4.300 3.800 1.600.7 2.200.7 3 .6.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+  <a class="boton" href="#reservar">Reservar</a>
+</nav>
+
+<header class="portada" id="inicio">
+  <img class="portada-logo" src="img/logo.webp?v=11" width="1080" height="1080" alt="Baltazar Barbería, est. 2026" fetchpriority="high">
+  <div class="portada-texto">
+    <h1>Tu corte en Manga, a la hora que tú escojas</h1>
+    <p>Elige servicio, barbero y hora. La solicitud nos llega por WhatsApp y te confirmamos por ahí mismo.</p>
+    <div class="acciones">
+      <a class="boton" href="#reservar">Reservar cita</a>
+      <a class="enlace" href="#servicios">Ver servicios y precios</a>
+    </div>
+    <p id="estado" class="estado"></p>
+    <a class="nota-google" href="#resenas"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8z"/></svg>5,0 en Google, 48 reseñas</a>
+  </div>
+</header>
+
+<main>
+  <section id="servicios" class="servicios">
+    <div class="servicios-titulo">
+      <h2>Servicios y precios</h2>
+      <p>Toca un servicio para reservarlo.</p>
+    </div>
+    <ul id="lista-servicios"></ul>
+    <img src="img/barbero.webp?v=11" width="1010" height="1010" loading="lazy" alt="Barbero de Baltazar junto a un cliente con degradado y barba perfilada">
+  </section>
+
+  <section id="reservar" class="reserva">
+    <h2>Reserva tu cita</h2>
+    <p>Responde cinco preguntas y envíala por WhatsApp.</p>
+    <div class="reserva-cuerpo">
+      <div id="poste" class="poste" aria-hidden="true"><div></div></div>
+      <form id="form-reserva" novalidate>
+        <div class="paso" id="paso-servicio">
+          <h3><button type="button" aria-controls="panel-servicio"><span id="t-servicio">¿Qué te vas a hacer?</span><b></b><i></i></button></h3>
+          <div class="panel" id="panel-servicio" role="radiogroup" aria-labelledby="t-servicio">
+          <div id="op-servicio" class="opciones dobles"></div>
+          <button class="seguir" type="button" hidden>Continuar</button>
+          </div>
+        </div>
+        <div class="paso" id="paso-barbero">
+          <h3><button type="button" aria-controls="panel-barbero"><span id="t-barbero">¿Con quién?</span><b></b><i></i></button></h3>
+          <div class="panel" id="panel-barbero" role="radiogroup" aria-labelledby="t-barbero">
+          <div id="op-barbero" class="opciones dobles"></div>
+          <button class="seguir" type="button" hidden>Continuar</button>
+          </div>
+        </div>
+        <div class="paso" id="paso-dia">
+          <h3><button type="button" aria-controls="panel-dia"><span id="t-dia">¿Qué día?</span><b></b><i></i></button></h3>
+          <div class="panel" id="panel-dia" role="radiogroup" aria-labelledby="t-dia">
+          <div id="op-dia" class="opciones dias"></div>
+          <button class="seguir" type="button" hidden>Continuar</button>
+          </div>
+        </div>
+        <div class="paso" id="paso-hora">
+          <h3><button type="button" aria-controls="panel-hora"><span id="t-hora">¿A qué hora?</span><b></b><i></i></button></h3>
+          <div class="panel" id="panel-hora" role="radiogroup" aria-labelledby="t-hora">
+          <div id="op-hora"></div>
+          <button class="seguir" type="button" hidden>Continuar</button>
+          </div>
+        </div>
+        <div class="paso" id="paso-datos">
+          <h3><button type="button" aria-controls="panel-datos"><span id="t-datos">¿A nombre de quién?</span><b></b><i></i></button></h3>
+          <div class="panel" id="panel-datos" role="group" aria-labelledby="t-datos">
+          <label class="campo">Tu nombre
+            <input name="nombre" type="text" autocomplete="name" maxlength="60" aria-describedby="error-nombre">
+          </label>
+          <p id="error-nombre" class="error" role="alert"></p>
+          <label id="campo-estudiante" class="casilla" hidden>
+            <input name="estudiante" type="checkbox"> <span>Soy estudiante de un colegio de Manga y llevo mi carné (25 % de descuento)</span>
+          </label>
+          <div class="resumen"><p id="resumen-cita"></p><strong id="resumen-valor"></strong></div>
+          <button class="boton" type="submit">Enviar reserva por WhatsApp</button>
+          <p class="nota">Tu cita queda lista cuando te confirmemos por WhatsApp.</p>
+          </div>
+        </div>
+      </form>
+      <div id="listo" class="listo" hidden>
+        <h3 tabindex="-1">Falta un toque: envía el mensaje en WhatsApp</h3>
+        <p>Te abrimos el chat con tu reserva escrita. Al enviarlo, te confirmamos por ahí.</p>
+        <div class="acciones">
+          <a id="reabrir" class="boton" href="#reservar" target="_blank" rel="noopener">Abrir WhatsApp otra vez</a>
+          <button id="editar" class="enlace" type="button">Cambiar algo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabajos" class="trabajos">
+    <h2>Cortes hechos en Baltazar</h2>
+    <div class="galeria" role="group" aria-label="Fotos de cortes">
+      <a href="https://www.instagram.com/baltazarbarberia/reel/DdmkfyrvHPd/" target="_blank" rel="noopener"><img src="img/corte-2.webp?v=11" width="640" height="843" loading="lazy" alt="Degradado medio con barba perfilada"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/reel/Dbqx4R3tR6p/" target="_blank" rel="noopener"><img src="img/corte-4.webp?v=11" width="640" height="843" loading="lazy" alt="Corte clásico con degradado bajo, visto de perfil"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/reel/Dbd8uKON8Kv/" target="_blank" rel="noopener"><img src="img/corte-5.webp?v=11" width="640" height="843" loading="lazy" alt="Peinado hacia atrás con degradado y barba definida"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/reel/DdjostwN8aU/" target="_blank" rel="noopener"><img src="img/corte-3.webp?v=11" width="640" height="843" loading="lazy" alt="Corte a tijera con volumen arriba"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/p/DeNKIkjvpq3/" target="_blank" rel="noopener"><img src="img/corte-1.webp?v=11" width="810" height="1080" loading="lazy" alt="Detalle de degradado y perfilado en la sien"></a>
+    </div>
+    <a class="enlace" href="https://www.instagram.com/baltazarbarberia/" target="_blank" rel="noopener">Ver más en Instagram</a>
+  </section>
+
+  <!-- Calificación, número de reseñas y cita tomados de su ficha de Google el 2 de diciembre de 2026. Actualizar también en la portada. -->
+  <section id="resenas" class="resenas">
+    <div>
+      <svg viewBox="0 0 120 24" width="170" height="34" fill="currentColor" role="img" aria-label="5 de 5 estrellas"><g transform="translate(0)"><path d="m12 2 3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8z"/></g><g transform="translate(24)"><path d="m12 2 3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8z"/></g><g transform="translate(48)"><path d="m12 2 3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8z"/></g><g transform="translate(72)"><path d="m12 2 3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8z"/></g><g transform="translate(96)"><path d="m12 2 3 6.500 7 .8-5.200 4.800 1.400 7L12 17.600 5.800 21.100l1.400-7L2 9.300l7-.8z"/></g></svg>
+      <h2>5,0 en Google con 48 reseñas</h2>
+      <a class="enlace" href="https://www.google.com/maps?cid=12603847036639065627" target="_blank" rel="noopener">Leer las reseñas en Google</a>
+    </div>
+    <figure>
+      <blockquote>“Gracias por el excelente corte a mis niños, les quedó perfecto.”</blockquote>
+      <figcaption>Eugenia Leon, reseña en Google</figcaption>
+    </figure>
+  </section>
+
+  <section class="promo">
+    <p class="promo-cifra">25 %</p>
+    <div>
+      <h2>Descuento para estudiantes de Manga</h2>
+      <p>En todos los servicios, de lunes a viernes, presentando tu carné estudiantil.</p>
+      <a class="boton" href="#reservar">Reservar cita</a>
+    </div>
+  </section>
+
+  <section id="preguntas" class="preguntas">
+    <h2>Preguntas frecuentes</h2>
+    <div>
+      <details><summary>¿Cómo reservo?</summary><p>Elige servicio, barbero, día y hora en <a href="#reservar">Reserva tu cita</a>. Se abre WhatsApp con el mensaje escrito y solo tienes que enviarlo.</p></details>
+      <details><summary>¿Cuándo queda confirmada mi cita?</summary><p>Cuando te respondamos por WhatsApp. Si esa hora ya está ocupada, te proponemos otra.</p></details>
+      <details><summary>¿Atienden domingos y festivos?</summary><p>Sí, de 9:30 a. m. a 5:00 p. m. De lunes a sábado abrimos de 8:30 a. m. a 8:30 p. m.</p></details>
+      <details><summary>¿Cortan el cabello a niños?</summary><p>Sí. Elige “Corte para niños” al reservar.</p></details>
+      <details><summary>¿Cómo funciona el descuento para estudiantes?</summary><p>Si estudias en un colegio de Manga tienes 25 % en todos los servicios, de lunes a viernes. Marca la casilla al reservar y trae tu carné.</p></details>
+      <details><summary>¿Dónde quedan?</summary><p>En la Carrera 19A #26-49, barrio Manga: 3er callejón, frente a Las Bongas.</p></details>
+    </div>
+  </section>
+
+  <section id="visita" class="visita">
+    <div>
+      <h2>Dónde estamos</h2>
+      <p>Carrera 19A #26-49, barrio Manga. 3er callejón, frente a Las Bongas. Cartagena.</p>
+    </div>
+    <div>
+      <h2>Horario</h2>
+      <dl>
+        <dt>Lunes a sábado</dt><dd>8:30 a. m. a 8:30 p. m.</dd>
+        <dt>Domingos y festivos</dt><dd>9:30 a. m. a 5:00 p. m.</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Contacto</h2>
+      <p>300 357 3381</p>
+      <p><a class="enlace" href="https://www.instagram.com/baltazarbarberia/" target="_blank" rel="noopener">@baltazarbarberia</a></p>
+    </div>
+    <div class="acciones">
+      <a class="boton" href="https://www.google.com/maps/dir/?api=1&amp;destination=10.4156105,-75.5383726" target="_blank" rel="noopener">Cómo llegar</a>
+      <a class="boton borde" href="tel:+573003573381">Llamar</a>
+    </div>
+    <iframe src="https://www.google.com/maps?cid=12603847036639065627&amp;output=embed" title="Mapa de Baltazar Barbería en Manga" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+</main>
+
+<footer>Baltazar Barbería, Cartagena</footer>
+
+<script src="reserva.js?v=11"></script>
+</body>
+</html>
