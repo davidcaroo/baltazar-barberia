@@ -122,6 +122,11 @@ section { padding: clamp(3.5rem, 8vw, 6.5rem) max(var(--lado), calc((100vw - 124
 .galeria { display: grid; grid-template-columns: repeat(5, 1fr); gap: .75rem; margin: 2rem 0 1.25rem; }
 .galeria img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; transition: filter .2s; }
 .galeria a:hover img { filter: brightness(1.15); }
+/* Los enlaces a reels llevan la señal de video */
+.galeria a { position: relative; display: block; }
+.galeria img { display: block; }
+.galeria a[href*="/reel/"]::before { content: ""; position: absolute; z-index: 1; top: 0; right: 0; width: 40px; height: 40px; background: var(--cuero); }
+.galeria a[href*="/reel/"]::after { content: ""; position: absolute; z-index: 1; top: 13px; right: 13px; width: 12px; height: 14px; background: var(--dorado); clip-path: polygon(0 0, 100% 50%, 0 100%); }
 
 .resenas { display: grid; grid-template-columns: 5fr 7fr; gap: 2rem clamp(2rem, 7vw, 6rem); align-items: center; }
 .resenas svg { color: var(--dorado); margin-left: -2px; }
@@ -153,7 +158,7 @@ section { padding: clamp(3.5rem, 8vw, 6.5rem) max(var(--lado), calc((100vw - 124
 .visita { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem clamp(2rem, 5vw, 4rem); }
 .visita h2 { font-size: 1.6rem; margin-bottom: .8rem; }
 .visita .acciones, .visita iframe { grid-column: 1 / -1; }
-.visita iframe { width: 100%; height: 24rem; border: 0; background: var(--carbon); }
+.visita iframe { width: 100%; height: 24rem; border: 0; background: #d9dbda; filter: invert(.9) hue-rotate(180deg) saturate(.5); } /* mapa oscuro */
 .visita dt { color: var(--claro); }
 .visita dd { margin: 0 0 .6rem; }
 
