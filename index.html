@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Marcellus&display=swap">
-<link rel="stylesheet" href="estilos.css?v=11">
+<link rel="stylesheet" href="estilos.css?v=13">
 <!-- Datos para Google. Al tener dominio, agregar "url" e "image" con direcciones completas -->
 <script type="application/ld+json">
 {
@@ -57,7 +57,7 @@
 </nav>
 
 <header class="portada" id="inicio">
-  <img class="portada-logo" src="img/logo.webp?v=11" width="1080" height="1080" alt="Baltazar Barbería, est. 2026" fetchpriority="high">
+  <img class="portada-logo" src="img/logo.webp?v=13" width="1080" height="1080" alt="Baltazar Barbería, est. 2026" fetchpriority="high">
   <div class="portada-texto">
     <h1>Tu corte en Manga, a la hora que tú escojas</h1>
     <p>Elige servicio, barbero y hora. La solicitud nos llega por WhatsApp y te confirmamos por ahí mismo.</p>
@@ -77,7 +77,7 @@
       <p>Toca un servicio para reservarlo.</p>
     </div>
     <ul id="lista-servicios"></ul>
-    <img src="img/barbero.webp?v=11" width="1010" height="1010" loading="lazy" alt="Barbero de Baltazar junto a un cliente con degradado y barba perfilada">
+    <img src="img/barbero.webp?v=13" width="1010" height="1010" loading="lazy" alt="Barbero de Baltazar junto a un cliente con degradado y barba perfilada">
   </section>
 
   <section id="reservar" class="reserva">
@@ -144,11 +144,11 @@
   <section id="trabajos" class="trabajos">
     <h2>Cortes hechos en Baltazar</h2>
     <div class="galeria" role="group" aria-label="Fotos de cortes">
-      <a href="https://www.instagram.com/baltazarbarberia/reel/DdmkfyrvHPd/" target="_blank" rel="noopener"><img src="img/corte-2.webp?v=11" width="640" height="843" loading="lazy" alt="Degradado medio con barba perfilada"></a>
-      <a href="https://www.instagram.com/baltazarbarberia/reel/Dbqx4R3tR6p/" target="_blank" rel="noopener"><img src="img/corte-4.webp?v=11" width="640" height="843" loading="lazy" alt="Corte clásico con degradado bajo, visto de perfil"></a>
-      <a href="https://www.instagram.com/baltazarbarberia/reel/Dbd8uKON8Kv/" target="_blank" rel="noopener"><img src="img/corte-5.webp?v=11" width="640" height="843" loading="lazy" alt="Peinado hacia atrás con degradado y barba definida"></a>
-      <a href="https://www.instagram.com/baltazarbarberia/reel/DdjostwN8aU/" target="_blank" rel="noopener"><img src="img/corte-3.webp?v=11" width="640" height="843" loading="lazy" alt="Corte a tijera con volumen arriba"></a>
-      <a href="https://www.instagram.com/baltazarbarberia/p/DeNKIkjvpq3/" target="_blank" rel="noopener"><img src="img/corte-1.webp?v=11" width="810" height="1080" loading="lazy" alt="Detalle de degradado y perfilado en la sien"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/reel/DdmkfyrvHPd/" target="_blank" rel="noopener"><img src="img/corte-2.webp?v=13" width="640" height="843" loading="lazy" alt="Degradado medio con barba perfilada"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/reel/Dbqx4R3tR6p/" target="_blank" rel="noopener"><img src="img/corte-4.webp?v=13" width="640" height="843" loading="lazy" alt="Corte clásico con degradado bajo, visto de perfil"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/reel/Dbd8uKON8Kv/" target="_blank" rel="noopener"><img src="img/corte-5.webp?v=13" width="640" height="843" loading="lazy" alt="Peinado hacia atrás con degradado y barba definida"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/reel/DdjostwN8aU/" target="_blank" rel="noopener"><img src="img/corte-3.webp?v=13" width="640" height="843" loading="lazy" alt="Corte a tijera con volumen arriba"></a>
+      <a href="https://www.instagram.com/baltazarbarberia/p/DeNKIkjvpq3/" target="_blank" rel="noopener"><img src="img/corte-1.webp?v=13" width="810" height="1080" loading="lazy" alt="Detalle de degradado y perfilado en la sien"></a>
     </div>
     <a class="enlace" href="https://www.instagram.com/baltazarbarberia/" target="_blank" rel="noopener">Ver más en Instagram</a>
   </section>
@@ -160,10 +160,40 @@
       <h2>5,0 en Google con 48 reseñas</h2>
       <a class="enlace" href="https://www.google.com/maps?cid=12603847036639065627" target="_blank" rel="noopener">Leer las reseñas en Google</a>
     </div>
-    <figure>
-      <blockquote>“Gracias por el excelente corte a mis niños, les quedó perfecto.”</blockquote>
-      <figcaption>Eugenia Leon, reseña en Google</figcaption>
-    </figure>
+    <div>
+      <!-- Rotan cada 3 segundos. Para sumar una reseña, copiar un <figure>: <blockquote> si es texto literal, <p> si es resumen. -->
+      <div class="rotador" id="rotador">
+        <figure class="visible">
+          <blockquote>“Gracias por el excelente corte a mis niños, les quedó perfecto.”</blockquote>
+          <figcaption>Eugenia Leon</figcaption>
+        </figure>
+        <figure>
+          <p>Destaca un corte limpio y bien detallado, y que Luis Alfonso trabaja sin afán.</p>
+          <figcaption>Christopher Wright</figcaption>
+        </figure>
+        <figure>
+          <p>Agradece a Luis Alfonso la buena atención y un corte tal como lo quería.</p>
+          <figcaption>Nicolas Pardo Jimenez</figcaption>
+        </figure>
+        <figure>
+          <p>Valora que Luis Alfonso escuche y cuide los detalles. Piensa volver.</p>
+          <figcaption>Jennifer Cortes</figcaption>
+        </figure>
+        <figure>
+          <p>Resalta el profesionalismo y el cuidado en los detalles.</p>
+          <figcaption>Davinson Marin</figcaption>
+        </figure>
+        <figure>
+          <p>Dice que fue su mejor corte hasta ahora y recomienda a Luis Alfonso.</p>
+          <figcaption>Daniel Hernandez</figcaption>
+        </figure>
+        <figure>
+          <p>Reconoce la experiencia de Baltazar y cómo entiende el estilo de cada cliente.</p>
+          <figcaption>Alejandro Narciso</figcaption>
+        </figure>
+      </div>
+      <button class="enlace" id="pausa" type="button" hidden>Pausar reseñas</button>
+    </div>
   </section>
 
   <section class="promo">
@@ -212,8 +242,14 @@
   </section>
 </main>
 
-<footer>Baltazar Barbería, Cartagena</footer>
+<footer>
+  <a class="marca" href="#inicio"><img src="img/icono.png" width="64" height="64" alt="">Baltazar Barbería</a>
+  <div>
+    <p>© 2026 Baltazar Barbería. Todos los derechos reservados.</p>
+    <p>Desarrollado por <a class="enlace" href="https://wa.me/573232231834" target="_blank" rel="noopener" aria-label="David Caro, escribir por WhatsApp">David Caro</a></p>
+  </div>
+</footer>
 
-<script src="reserva.js?v=11"></script>
+<script src="reserva.js?v=13"></script>
 </body>
 </html>

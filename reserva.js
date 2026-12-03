@@ -238,6 +238,24 @@ if (typeof document !== "undefined") {
   });
 
   abrir("servicio", false);
+
+  // Reseñas: cambian cada 3 s; se detienen con el botón, con el cursor encima o si el equipo pide menos movimiento
+  const rotador = $("#rotador"), pausa = $("#pausa");
+  let reloj;
+  const siguiente = () => {
+    if (matchMedia("(hover: hover)").matches && rotador.matches(":hover")) return;
+    const actual = rotador.querySelector(".visible");
+    actual.classList.remove("visible");
+    (actual.nextElementSibling || rotador.firstElementChild).classList.add("visible");
+  };
+  const rotar = (activo) => {
+    clearInterval(reloj);
+    reloj = activo ? setInterval(siguiente, 3000) : 0;
+    pausa.textContent = activo ? "Pausar reseñas" : "Reproducir reseñas";
+  };
+  pausa.hidden = false;
+  pausa.addEventListener("click", () => rotar(!reloj));
+  rotar(!matchMedia("(prefers-reduced-motion: reduce)").matches);
 }
 
 if (typeof module !== "undefined") module.exports = { festivos, horas, textoHora, textoPrecio, mensaje, clave, estado, valor, textoDuracion };
