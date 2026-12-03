@@ -239,6 +239,10 @@ if (typeof document !== "undefined") {
 
   abrir("servicio", false);
 
+  const cinta = $("#cinta");
+  cinta.append(cinta.firstElementChild.cloneNode(true));
+  cinta.addEventListener("click", () => cinta.setAttribute("aria-pressed", cinta.getAttribute("aria-pressed") !== "true"));
+
   // Reseñas: cambian cada 3 s; se detienen con el botón, con el cursor encima o si el equipo pide menos movimiento
   const rotador = $("#rotador"), pausa = $("#pausa");
   let reloj;
